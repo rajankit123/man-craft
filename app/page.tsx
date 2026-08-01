@@ -189,7 +189,7 @@ const testimonials = [
   {
     name: "Liam Carter",
     review:
-      "The beard shaping and fade were immaculate. Man Craft is the standard for modern men’s grooming in the city.",
+      "The beard shaping and fade were immaculate. D2 MEN'S SALON is the standard for modern men’s grooming in the city.",
     rating: 5,
     avatar:
       "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
@@ -310,7 +310,7 @@ export default function Home() {
           >
             <div className="flex flex-col items-center gap-4">
               <div className="h-12 w-12 animate-spin rounded-full border-2 border-white/20 border-t-[#d4af37]" />
-              <p className="font-display text-2xl tracking-[0.3em] text-white/80">MAN CRAFT</p>
+              <p className="font-display text-2xl tracking-[0.3em] text-white/80">D2 MEN'S SALON</p>
             </div>
           </motion.div>
         )}
@@ -325,10 +325,10 @@ export default function Home() {
           <div className="section-shell flex items-center justify-between py-4">
             <a href="#home" className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d4af37]/40 bg-white/5 font-display text-sm tracking-[0.18em] text-[#d4af37]">
-                MC
+                D2
               </div>
               <div>
-                <div className="font-display text-xl tracking-[0.2em]">MAN CRAFT</div>
+                <div className="font-display text-xl tracking-[0.2em]">D2 MEN'S SALON</div>
               </div>
             </a>
 
@@ -401,8 +401,8 @@ export default function Home() {
           >
             <span className="eyebrow">Refined grooming studio</span>
             <h1 className="mt-6 font-display text-5xl leading-[0.96] text-white md:text-7xl xl:text-[5.5rem]">
-              Crafting Confidence,
-              <span className="gold-text block">One Cut at a Time.</span>
+              D2 MEN'S SALON,
+              <span className="gold-text block">Precision With Presence.</span>
             </h1>
             <p className="mt-6 max-w-lg text-base text-white/75 md:text-lg">
               Precision barbering for modern men — blending craftsmanship, luxury detail, and a quietly confident aesthetic.
@@ -458,7 +458,7 @@ export default function Home() {
                 Elevated grooming for a sharper lifestyle.
               </h2>
               <p className="mt-6 max-w-xl text-lg text-white/70">
-                Man Craft was created for men who value confidence, detail, and a refined routine. We blend modern barber artistry with timeless grooming rituals to create a signature experience that feels as premium as it looks.
+                D2 MEN'S SALON was created for men who value confidence, detail, and a refined routine. We blend modern barber artistry with timeless grooming rituals to create a signature experience that feels as premium as it looks.
               </p>
               <p className="mt-4 max-w-xl text-base text-white/60">
                 From precision fades to luxury shaves and beard architecture, every service is designed around personal style, comfort, and lasting confidence.
@@ -768,7 +768,7 @@ export default function Home() {
               <div className="mt-8 space-y-4 text-white/75">
                 <div className="flex items-center gap-3"><MapPin className="h-5 w-5 text-[#d4af37]" /> 22 King Street, Mayfair, London</div>
                 <div className="flex items-center gap-3"><Phone className="h-5 w-5 text-[#d4af37]" /> +44 20 5555 0199</div>
-                <div className="flex items-center gap-3"><Mail className="h-5 w-5 text-[#d4af37]" /> hello@mancraftstudio.com</div>
+                <div className="flex items-center gap-3"><Mail className="h-5 w-5 text-[#d4af37]" /> hello@d2menssalon.com</div>
                 <div className="flex items-center gap-3"><Clock3 className="h-5 w-5 text-[#d4af37]" /> Tue – Sun: 9:00 AM – 8:00 PM</div>
               </div>
             </div>
@@ -881,7 +881,7 @@ export default function Home() {
           <div className="section-shell grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-[#101010]">
               <iframe
-                title="Man Craft Studio map"
+                title="D2 MEN'S SALON Studio map"
                 src="https://www.google.com/maps?q=Mayfair%20London&output=embed"
                 className="h-[420px] w-full border-0 grayscale"
                 loading="lazy"
@@ -895,7 +895,7 @@ export default function Home() {
               <div className="mt-6 space-y-5 text-white/70">
                 <div className="flex items-center gap-3"><Phone className="h-5 w-5 text-[#d4af37]" /> +44 20 5555 0199</div>
                 <div className="flex items-center gap-3"><MessageSquareText className="h-5 w-5 text-[#d4af37]" /> WhatsApp Concierge</div>
-                <div className="flex items-center gap-3"><Mail className="h-5 w-5 text-[#d4af37]" /> hello@mancraftstudio.com</div>
+                <div className="flex items-center gap-3"><Mail className="h-5 w-5 text-[#d4af37]" /> hello@d2menssalon.com</div>
                 <div className="flex items-center gap-3"><MapPin className="h-5 w-5 text-[#d4af37]" /> 22 King Street, Mayfair</div>
               </div>
 
@@ -920,7 +920,7 @@ export default function Home() {
           <div>
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[#d4af37]/40 bg-white/5 font-display text-sm tracking-[0.16em] text-[#d4af37]">MC</div>
-              <div className="font-display text-2xl tracking-[0.16em]">MAN CRAFT</div>
+              <div className="font-display text-2xl tracking-[0.16em]">D2 MEN'S SALON</div>
             </div>
           </div>
 
@@ -932,7 +932,7 @@ export default function Home() {
             <a href="#contact">Contact</a>
           </div>
 
-          <div className="text-sm text-white/55">© 2026 Man Craft. All rights reserved.</div>
+          <div className="text-sm text-white/55">© 2026 D2 MEN'S SALON. All rights reserved.</div>
         </div>
       </footer>
 

@@ -14,11 +14,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rajankit123.github.io/man-craft"),
-  title: "Man Craft | Luxury Men’s Barber Shop",
+  title: "D2 MEN'S SALON | Luxury Men’s Barber Shop",
   description:
-    "Man Craft is a luxury men’s barber shop offering premium haircuts, beard care, grooming, and bespoke appointments in a refined, cinematic experience.",
+    "D2 MEN'S SALON is a luxury men’s barber shop offering premium haircuts, beard care, grooming, and bespoke appointments in a refined, cinematic experience.",
   openGraph: {
-    title: "Man Craft | Luxury Men’s Barber Shop",
+    title: "D2 MEN'S SALON | Luxury Men’s Barber Shop",
     description:
       "Crafting confidence, one cut at a time. Discover precision barbering, luxury grooming, and bespoke memberships.",
     type: "website",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Man Craft | Luxury Men’s Barber Shop",
+    title: "D2 MEN'S SALON | Luxury Men’s Barber Shop",
     description:
       "Crafting confidence, one cut at a time. Discover precision barbering, luxury grooming, and bespoke memberships.",
   },
